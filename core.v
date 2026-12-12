@@ -155,7 +155,7 @@ module arm32_core(
     always @(posedge clk or negedge rst) begin
         if (!rst) begin
             prev_nzcv <= 4'b0000;
-        end else if (set_cpsr)
+        end else if (set_cpsr && condition_fulfilled)
             prev_nzcv <= nzcv;
     end
 endmodule
