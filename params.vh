@@ -9,7 +9,7 @@
 `define IMM_WIDTH 8
 
 // Address width
-`define AWIDTH 8
+`define AWIDTH 32
 
 // Instruction width
 `define IWIDTH 32
